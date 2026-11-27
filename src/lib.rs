@@ -184,8 +184,8 @@ impl Amm for OmnipairAmmClient {
         })
     }
 
-    fn label(&self) -> String {
-        "Omnipair".to_string()
+    fn label(&self) -> &'static str {
+        "Omnipair"
     }
 
     fn program_id(&self) -> Pubkey {
